@@ -1,0 +1,44 @@
+.logo {
+  background-image: url("resources/logo.png");
+  height: 150px;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url("fonts/Quicksand-Medium.ttf");
+}
+
+* {
+  font-family: "Quicksand";
+  font-size: 14px;
+}
+
+.title {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.signInbackground,
+.signUpbackground {
+  background-image: url("resources/SignIn.svg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.signUpbackground {
+  background-image: url("resources/SignUp.svg");
+}
+
+.product:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition-duration: 1s;
+}
+
+.product:hover:after {
+  transition-duration: 1s;
+}
